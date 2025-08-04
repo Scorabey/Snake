@@ -1,0 +1,16 @@
+body {
+    background-color: black;
+}
+.seg-snake {
+    height: 20px;
+    width: 20px;
+    border-radius: 100%;
+    background-color: aliceblue;
+    position: absolute;
+    box-shadow: 0px 0px 40px 10px wheat;
+}
+.coords {
+    color: aliceblue;
+    border: solid wheat 1px;
+    box-shadow: 0px 0px 40px 4px;
+}
